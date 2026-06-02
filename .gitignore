@@ -1,0 +1,18 @@
+# 依赖
+node_modules/
+
+# 运行中间数据(原始抓取、日志、锁)
+folo-digest/state/raw-view-*.json
+folo-digest/state/*.log
+folo-digest/logs/
+
+# 本地环境状态 / 配置(含本机 session、pid、个人权限设置)
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+.claude/scheduled_tasks.lock
+
+# MCP / 工具临时产物
+.playwright-mcp/
+
+# 系统
+.DS_Store
